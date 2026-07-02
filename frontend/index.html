@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hemoglobin Detection</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>👁️ Hemoglobin Detection</h1>
+    <p class="subtitle">AI-Based Non-Invasive Anemia Detection</p>
+
+    <label>Step 1: Enter Patient Details</label>
+    <input type="text" id="patientName" placeholder="Enter Patient Name" />
+
+    <label>Step 2: Upload Eye Image</label>
+    <div id="dropZone" class="drop-zone">
+      <span>Drag &amp; Drop Eye Image<br>or click to browse from your device</span>
+      <input type="file" id="eyeImage" accept="image/png, image/jpeg" hidden />
+    </div>
+    <img id="preview" class="preview" hidden />
+
+    <button id="analyzeBtn" disabled>Analyze Hemoglobin</button>
+
+    <div id="result" class="result" hidden></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
